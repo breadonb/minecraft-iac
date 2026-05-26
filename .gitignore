@@ -1,0 +1,17 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+
+# Local artifacts
+.last_public_ip
+
+# Credentials -- never commit these
+.env
+*.pem
+aws_credentials*
